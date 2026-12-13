@@ -1,17 +1,17 @@
-package com.artformgames.injector.bungeeauthproxy;
+package com.eashweaver.injector.bungeeauthproxy;
 
 import cc.carm.lib.configuration.EasyConfiguration;
-import com.artformgames.injector.bungeeauthproxy.handler.AuthHandler;
-import com.artformgames.injector.bungeeauthproxy.handler.ProxiedAuthHandler;
-import com.artformgames.injector.bungeeauthproxy.transformer.HttpClientTransformer;
+import com.eashweaver.injector.bungeeauthproxy.handler.AuthHandler;
+import com.eashweaver.injector.bungeeauthproxy.handler.ProxiedAuthHandler;
+import com.eashweaver.injector.bungeeauthproxy.transformer.HttpClientTransformer;
 import io.netty.channel.EventLoop;
 import net.md_5.bungee.api.Callback;
 import net.md_5.bungee.http.HttpClient;
 
 import java.lang.instrument.Instrumentation;
 
-import static com.artformgames.injector.bungeeauthproxy.Logging.debug;
-import static com.artformgames.injector.bungeeauthproxy.Logging.log;
+import static com.eashweaver.injector.bungeeauthproxy.Logging.debug;
+import static com.eashweaver.injector.bungeeauthproxy.Logging.log;
 
 public class BungeeAuthProxy {
 

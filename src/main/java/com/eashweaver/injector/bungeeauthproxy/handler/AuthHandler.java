@@ -1,4 +1,4 @@
-package com.artformgames.injector.bungeeauthproxy.handler;
+package com.eashweaver.injector.bungeeauthproxy.handler;
 
 import io.netty.channel.EventLoop;
 import net.md_5.bungee.api.Callback;

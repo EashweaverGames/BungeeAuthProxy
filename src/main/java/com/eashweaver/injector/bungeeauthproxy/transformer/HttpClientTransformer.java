@@ -1,6 +1,6 @@
-package com.artformgames.injector.bungeeauthproxy.transformer;
+package com.eashweaver.injector.bungeeauthproxy.transformer;
 
-import com.artformgames.injector.bungeeauthproxy.Config;
+import com.eashweaver.injector.bungeeauthproxy.Config;
 import javassist.*;
 
 import java.io.ByteArrayInputStream;
@@ -8,8 +8,8 @@ import java.lang.instrument.ClassFileTransformer;
 import java.lang.instrument.IllegalClassFormatException;
 import java.security.ProtectionDomain;
 
-import static com.artformgames.injector.bungeeauthproxy.Logging.debug;
-import static com.artformgames.injector.bungeeauthproxy.Logging.error;
+import static com.eashweaver.injector.bungeeauthproxy.Logging.debug;
+import static com.eashweaver.injector.bungeeauthproxy.Logging.error;
 
 public class HttpClientTransformer implements ClassFileTransformer {
 
@@ -28,7 +28,7 @@ public class HttpClientTransformer implements ClassFileTransformer {
             CtMethod handleMethod = clazz.getDeclaredMethod("get", new CtClass[]{stringClass, eventLoopClass, callbackClass});
             debug("Injecting into " + handleMethod.getLongName());
 
-            handleMethod.setBody("{com.artformgames.injector.bungeeauthproxy.BungeeAuthProxy.submitRequest($1, $2, $3);}");
+            handleMethod.setBody("{com.eashweaver.injector.bungeeauthproxy.BungeeAuthProxy.submitRequest($1, $2, $3);}");
 
             if (Config.ADVANCE.REMOVE_UNUSED_FILED.getNotNull()) {
                 // remove unused static initializer

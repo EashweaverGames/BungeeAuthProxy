@@ -1,4 +1,4 @@
-package com.artformgames.injector.bungeeauthproxy.channel;
+package com.eashweaver.injector.bungeeauthproxy.channel;
 
 import io.netty.handler.proxy.HttpProxyHandler;
 import io.netty.handler.proxy.ProxyHandler;
@@ -9,7 +9,7 @@ import java.net.InetSocketAddress;
 import java.util.Arrays;
 import java.util.function.Supplier;
 
-import static com.artformgames.injector.bungeeauthproxy.Config.PROXY.*;
+import static com.eashweaver.injector.bungeeauthproxy.Config.PROXY.*;
 
 public enum ProxyProtocolType {
 

@@ -1,4 +1,4 @@
 Manifest-Version: 1.0
-Premain-Class: com.artformgames.injector.bungeeauthproxy.BungeeAuthProxy
+Premain-Class: com.eashweaver.injector.bungeeauthproxy.BungeeAuthProxy
 Can-Redefine-Classes: true
 Can-Retransform-Classes: true

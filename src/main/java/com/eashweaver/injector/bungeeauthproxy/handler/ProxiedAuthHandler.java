@@ -1,8 +1,8 @@
-package com.artformgames.injector.bungeeauthproxy.handler;
+package com.eashweaver.injector.bungeeauthproxy.handler;
 
-import com.artformgames.injector.bungeeauthproxy.Config;
-import com.artformgames.injector.bungeeauthproxy.channel.ProxiedHttpInitializer;
-import com.artformgames.injector.bungeeauthproxy.channel.ProxyProtocolType;
+import com.eashweaver.injector.bungeeauthproxy.Config;
+import com.eashweaver.injector.bungeeauthproxy.channel.ProxiedHttpInitializer;
+import com.eashweaver.injector.bungeeauthproxy.channel.ProxyProtocolType;
 import com.google.common.base.Preconditions;
 import com.google.common.cache.Cache;
 import com.google.common.cache.CacheBuilder;
@@ -21,7 +21,7 @@ import java.net.UnknownHostException;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.TimeUnit;
 
-import static com.artformgames.injector.bungeeauthproxy.Logging.debug;
+import static com.eashweaver.injector.bungeeauthproxy.Logging.debug;
 
 public class ProxiedAuthHandler implements AuthHandler {
 

@@ -8,9 +8,9 @@
 
 README LANGUAGES [ [**English**](README.md) | [中文](README_CN.md)  ]
 
-![CodeSize](https://img.shields.io/github/languages/code-size/ArtformGames/BungeeAuthProxy)
-[![Download](https://img.shields.io/github/downloads/ArtformGames/BungeeAuthProxy/total)](https://github.com/ArtformGames/BungeeAuthProxy/releases)
-[![Java CI with Maven](https://github.com/ArtformGames/BungeeAuthProxy/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/ArtformGames//actions/workflows/maven.yml)
+![CodeSize](https://img.shields.io/github/languages/code-size/EashweaverGames/BungeeAuthProxy)
+[![Download](https://img.shields.io/github/downloads/EashweaverGames/BungeeAuthProxy/total)](https://github.com/EashweaverGames/BungeeAuthProxy/releases)
+[![Java CI with Maven](https://github.com/EashweaverGames/BungeeAuthProxy/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/EashweaverGames/BungeeAuthProxy/actions/workflows/maven.yml)
 ![Support](https://img.shields.io/badge/Minecraft-Java%201.16--Latest-green)
 
 # **BungeeAuthProxy**
@@ -22,7 +22,7 @@ which is trying to solve the problem of inability to access the MineCraft online
 
 **Before using this injector, make sure that your Java version is 11 or above.**
 
-1. Download latest release from [here](https://github.com/ArtformGames/BungeeAuthProxy/releases) .
+1. Download latest release from [here](https://github.com/EashweaverGames/BungeeAuthProxy/releases) .
 2. Put the jar file into the folder of your BungeeCord server (same path with server jar).
 3. Add the `-javaagent:BungeeAuthProxy.jar[=<CONFIG-FILE-NAME>]` before `-jar <server-jar>.jar` to the start command of
    your BungeeCord server.
@@ -73,11 +73,11 @@ The source code of this project adopts the [GNU General Public License v3.0](htt
 ## Supports
 
 
-This project is mainly developed by the [Artfrom Games](https://github.com/ArtformGames/) .
+This project is mainly developed by the [Eashweaver Games](https://github.com/EashweaverGames/) .
 
-<img src="https://raw.githubusercontent.com/ArtformGames/.github/master/logo/logo_full.svg" width="317px" height="117px" alt="ArtformGames">
+<img src="https://raw.githubusercontent.com/EashweaverGames/.github/master/logo/logo_full.svg" width="317px" height="117px" alt="EashweaverGames">
 
 Many thanks to Jetbrains for kindly providing a license for us to work on this and other open-source projects.  
 
-[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/ArtformGames/BungeeAuthProxy)
+[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/EashweaverGames/BungeeAuthProxy)
 

@@ -1,6 +1,6 @@
-package com.artformgames.injector.bungeeauthproxy.channel;
+package com.eashweaver.injector.bungeeauthproxy.channel;
 
-import com.artformgames.injector.bungeeauthproxy.Config;
+import com.eashweaver.injector.bungeeauthproxy.Config;
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelInitializer;
 import io.netty.handler.codec.http.HttpClientCodec;

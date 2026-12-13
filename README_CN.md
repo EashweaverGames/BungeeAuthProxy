@@ -8,9 +8,9 @@
 
 README LANGUAGES [ [English](README.md) | [**中文**](README_CN.md)  ]
 
-![CodeSize](https://img.shields.io/github/languages/code-size/ArtformGames/BungeeAuthProxy)
-[![Download](https://img.shields.io/github/downloads/ArtformGames/BungeeAuthProxy/total)](https://github.com/ArtformGames/BungeeAuthProxy/releases)
-[![Java CI with Maven](https://github.com/ArtformGames/BungeeAuthProxy/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/ArtformGames//actions/workflows/maven.yml)
+![CodeSize](https://img.shields.io/github/languages/code-size/EashweaverGames/BungeeAuthProxy)
+[![Download](https://img.shields.io/github/downloads/EashweaverGames/BungeeAuthProxy/total)](https://github.com/EashweaverGames/BungeeAuthProxy/releases)
+[![Java CI with Maven](https://github.com/EashweaverGames/BungeeAuthProxy/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/EashweaverGames/BungeeAuthProxy/actions/workflows/maven.yml)
 ![Support](https://img.shields.io/badge/Minecraft-Java%201.16--Latest-green)
 
 # **BungeeAuthProxy**
@@ -22,7 +22,7 @@ BungeeCord 服务器的身份验证代理注入器，
 
 **在使用此注入器之前，请确保您的 Java 版本为 11 或更高版本。**
 
-1. [在这里](https://github.com/ArtformGames/BungeeAuthProxy/releases)下载最新版本的注入器包。
+1. [在这里](https://github.com/EashweaverGames/BungeeAuthProxy/releases)下载最新版本的注入器包。
 2. 将 jar 文件放入 BungeeCord 服务器的文件夹中（与服务器jar在同一个文件夹）。
 3. 在开服命令的 `-jar <server-jar>.jar` 前添加 `-javaagent:BungeeAuthProxy.jar[=<CONFIG-FILE-NAME>]`。
     - 以最简单的开发指令为例 `java -javaagent:BungeeAuthProxy.jar -jar BungeeCord.jar`
@@ -73,8 +73,8 @@ advance:
 
 ## 支持
 
-此项目由 [Artfrom Games](https://github.com/ArtformGames/) 主持开发与维护。
+此项目由 [Eashweaver Games](https://github.com/EashweaverGames/) 主持开发与维护。
 
 万分感谢 Jetbrains 为我们提供了从事此项目和其他开源项目的许可。
-[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/ArtformGames/BungeeAuthProxy)
+[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/EashweaverGames/BungeeAuthProxy)
 

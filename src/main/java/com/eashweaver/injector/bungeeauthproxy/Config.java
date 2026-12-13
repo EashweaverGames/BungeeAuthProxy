@@ -1,13 +1,13 @@
-package com.artformgames.injector.bungeeauthproxy;
+package com.eashweaver.injector.bungeeauthproxy;
 
 import cc.carm.lib.configuration.core.Configuration;
 import cc.carm.lib.configuration.core.annotation.HeaderComment;
 import cc.carm.lib.configuration.core.value.type.ConfiguredValue;
-import com.artformgames.injector.bungeeauthproxy.channel.ProxyProtocolType;
+import com.eashweaver.injector.bungeeauthproxy.channel.ProxyProtocolType;
 
 @HeaderComment({
         "BungeeAuthProxy injector configurations",
-        "See https://github.com/ArtformGames/BungeeAuthProxy for more information."
+        "See https://github.com/EashweaverGames/BungeeAuthProxy for more information."
 })
 public interface Config extends Configuration {
 
